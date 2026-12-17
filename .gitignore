@@ -1,0 +1,38 @@
+# ==============================================================================
+# SGTI — Tech Level | .gitignore Corporativo
+# ==============================================================================
+
+# Uploads de usuários e anexos do chat (mantém estrutura e hardening .htaccess)
+uploads/chat/t*/
+uploads/avatars/t*/
+!uploads/.htaccess
+!uploads/chat/index.html
+!uploads/avatars/index.html
+
+# Variáveis de ambiente e sobrescritas locais
+.env
+.env.*
+!.env.example
+db.local.php
+
+# Logs, caches e arquivos temporários
+*.log
+*.tmp
+*.bak
+*.swp
+error_log
+php_error.log
+
+# Dependências e artefatos de build Node/TS
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# IDEs, editores e arquivos de sistema operacional
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+desktop.ini

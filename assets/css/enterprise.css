@@ -1,0 +1,1154 @@
+/* ==========================================================================
+   SGTI TechLevel - Tema Empresarial Clássico (Soft Corporate ERP Aesthetic)
+   Cores suavizadas, geometria estruturada, alta legibilidade e conforto visual
+   ========================================================================== */
+
+:root,
+[data-bs-theme="light"] {
+    /* Identidade Visual Tech Level (Clássico Empresarial Suavizado) */
+    --sgti-navy: #0F2F4B;
+    --sgti-brand-paper: #ECEBEB;
+    --sgti-bg: #ECEEEF;
+    --sgti-surface: #FFFFFF;
+    --sgti-surface-alt: #F4F6F8;
+    --sgti-header-bg: linear-gradient(180deg, #F8FAFB 0%, #ECEFF3 100%);
+    --sgti-topbar-bg: #F6F8FA;
+    --sgti-border: #CDD7E0;
+    --sgti-border-strong: #B4C2CF;
+
+    /* Sidebar clássica Azul Marinho Tech Level */
+    --sgti-sidebar-bg: linear-gradient(180deg, #133654 0%, #0D263D 100%);
+    --sgti-sidebar-border: #0A1E30;
+    --sgti-sidebar-text: #CCD8E4;
+    --sgti-sidebar-muted: #8BA4BA;
+    --sgti-sidebar-hover: rgba(255, 255, 255, 0.08);
+    --sgti-sidebar-active-bg: #2B5B7D;
+    --sgti-sidebar-active-bar: #8CBAD8;
+
+    /* Texto */
+    --sgti-text: #1B2C3B;
+    --sgti-text-muted: #5A6B7B;
+
+    /* Paleta corporativa suavizada derivada da marca Tech Level */
+    --sgti-primary: #41779B;
+    --sgti-primary-hover: #315F7E;
+    --sgti-primary-soft: #E8F1F7;
+    --sgti-teal: #50827D;
+    --sgti-success: #4A8268;
+    --sgti-success-soft: #E9F3EE;
+    --sgti-warning: #B58946;
+    --sgti-warning-soft: #FBF5E9;
+    --sgti-danger: #B05A59;
+    --sgti-danger-soft: #F9ECEC;
+    --sgti-indigo: #5F6C8F;
+    --sgti-neutral: #6C7A89;
+
+    /* Tabelas */
+    --sgti-table-head-bg: #E6EDF3;
+    --sgti-table-head-text: #1B364F;
+    --sgti-table-stripe: #F8FAFC;
+    --sgti-table-hover: #ECF3F8;
+
+    /* Compatibilidade */
+    --sidebar-bg: #0F2F4B;
+    --main-bg: #ECEEEF;
+    --card-bg: #FFFFFF;
+    --ssgo-card-border: #CDD7E0;
+
+    /* Override suavizado do Bootstrap 5 */
+    --bs-primary: #41779B;
+    --bs-primary-rgb: 65, 119, 155;
+    --bs-info: #41779B;
+    --bs-info-rgb: 65, 119, 155;
+    --bs-success: #4A8268;
+    --bs-success-rgb: 74, 130, 104;
+    --bs-warning: #B58946;
+    --bs-warning-rgb: 181, 137, 70;
+    --bs-danger: #B05A59;
+    --bs-danger-rgb: 176, 90, 89;
+    --bs-secondary: #6C7A89;
+    --bs-secondary-rgb: 108, 122, 137;
+    --bs-body-bg: #ECEEEF;
+    --bs-body-color: #1B2C3B;
+    --bs-border-color: #CDD7E0;
+    --bs-border-radius: 4px;
+    --bs-border-radius-sm: 3px;
+    --bs-border-radius-lg: 5px;
+    --bs-link-color: #2E6082;
+    --bs-link-hover-color: #0F2F4B;
+}
+
+[data-bs-theme="dark"] {
+    /* Modo escuro corporativo suavizado (Marinho Ardósia Tech Level, sem neon) */
+    --sgti-navy: #0D243A;
+    --sgti-brand-paper: #ECEBEB;
+    --sgti-bg: #151E27;
+    --sgti-surface: #1D2834;
+    --sgti-surface-alt: #23303E;
+    --sgti-header-bg: linear-gradient(180deg, #253342 0%, #1E2A36 100%);
+    --sgti-topbar-bg: #19232D;
+    --sgti-border: #314152;
+    --sgti-border-strong: #41556A;
+
+    --sgti-sidebar-bg: linear-gradient(180deg, #102A42 0%, #0B1E30 100%);
+    --sgti-sidebar-border: #081623;
+    --sgti-sidebar-text: #BDD0E0;
+    --sgti-sidebar-muted: #7B95AC;
+    --sgti-sidebar-hover: rgba(255, 255, 255, 0.06);
+    --sgti-sidebar-active-bg: #295270;
+    --sgti-sidebar-active-bar: #82B3D4;
+
+    --sgti-text: #D7E1EB;
+    --sgti-text-muted: #93A6B8;
+
+    --sgti-primary: #5D92B6;
+    --sgti-primary-hover: #4B7FA3;
+    --sgti-primary-soft: rgba(93, 146, 182, 0.16);
+    --sgti-teal: #639690;
+    --sgti-success: #5E997D;
+    --sgti-success-soft: rgba(94, 153, 125, 0.16);
+    --sgti-warning: #C49B59;
+    --sgti-warning-soft: rgba(196, 155, 89, 0.16);
+    --sgti-danger: #C26E6D;
+    --sgti-danger-soft: rgba(194, 110, 109, 0.16);
+    --sgti-indigo: #7B88AD;
+    --sgti-neutral: #8B9AA8;
+
+    --sgti-table-head-bg: #23313F;
+    --sgti-table-head-text: #C4D2DF;
+    --sgti-table-stripe: #202C38;
+    --sgti-table-hover: #293746;
+
+    --sidebar-bg: #0D243A;
+    --main-bg: #151E27;
+    --card-bg: #1D2834;
+    --ssgo-card-border: #314152;
+
+    --bs-primary: #5D92B6;
+    --bs-primary-rgb: 93, 146, 182;
+    --bs-info: #5D92B6;
+    --bs-info-rgb: 93, 146, 182;
+    --bs-success: #5E997D;
+    --bs-success-rgb: 94, 153, 125;
+    --bs-warning: #C49B59;
+    --bs-warning-rgb: 196, 155, 89;
+    --bs-danger: #C26E6D;
+    --bs-danger-rgb: 194, 110, 109;
+    --bs-body-bg: #151E27;
+    --bs-body-color: #D7E1EB;
+    --bs-border-color: #314152;
+    --bs-link-color: #7DB0D2;
+}
+
+/* ==========================================================================
+   Tipografia e Base Clássica
+   ========================================================================== */
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+html,
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif;
+    font-size: 13.5px;
+    line-height: 1.45;
+    background-color: var(--sgti-bg);
+    color: var(--sgti-text);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: var(--sgti-text);
+    letter-spacing: -0.01em;
+}
+
+.font-mono-erp {
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.92em;
+}
+
+/* ==========================================================================
+   Sidebar Corporativa Clássica
+   ========================================================================== */
+.sidebar {
+    width: 244px;
+    height: 100vh;
+    height: 100dvh;
+    position: fixed !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    background: var(--sgti-sidebar-bg);
+    border-right: 1px solid var(--sgti-sidebar-border);
+    z-index: 1040;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    box-shadow: 1px 0 6px rgba(0, 0, 0, 0.12);
+    transition: width 0.2s ease, transform 0.22s ease;
+    overflow: hidden;
+    overscroll-behavior: contain;
+    contain: layout style;
+}
+
+.sidebar-brand-wrap {
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.sidebar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 9px 12px 8px;
+    color: #EDF2F7;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.18);
+    flex-shrink: 0;
+}
+
+.sidebar-brand:hover {
+    color: #FFFFFF;
+}
+
+.sidebar-logo-plate {
+    background: var(--sgti-brand-paper);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 3px;
+    padding: 4px 10px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.sidebar-logo-plate img.sidebar-logo-full {
+    display: block;
+    width: auto;
+    max-width: 140px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.sidebar-logo-plate img.sidebar-logo-mini {
+    display: none;
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.sidebar-mobile-close {
+    display: none;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #E2EAF2;
+    border-radius: 3px;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.sidebar-mobile-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFFFFF;
+}
+
+.sidebar-brand-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.65rem;
+    color: var(--sgti-sidebar-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0 2px;
+}
+
+.sidebar-brand-caption strong {
+    color: #D9E5F0;
+    font-weight: 700;
+}
+
+.sidebar-menu-scroll {
+    flex: 1 1 0%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 0;
+    padding: 6px 0;
+    overscroll-behavior: contain;
+}
+
+.sidebar-menu-scroll::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar-menu-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 2px;
+}
+
+.sidebar-section-label {
+    font-size: 0.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sgti-sidebar-muted);
+    padding: 7px 14px 3px;
+    margin-top: 1px;
+    white-space: nowrap;
+}
+
+.sidebar .nav-link {
+    color: var(--sgti-sidebar-text);
+    padding: 6px 14px;
+    border-radius: 0;
+    border-left: 3px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 1px 0;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 400;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar .nav-link i {
+    font-size: 0.95rem;
+    width: 18px;
+    text-align: center;
+    opacity: 0.85;
+}
+
+.sidebar .nav-link:hover {
+    background: var(--sgti-sidebar-hover);
+    color: #FFFFFF;
+}
+
+.sidebar .nav-link.active {
+    background: var(--sgti-sidebar-active-bg);
+    border-left-color: var(--sgti-sidebar-active-bar);
+    color: #FFFFFF;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+.sidebar .nav-link.active i {
+    opacity: 1;
+}
+
+.sidebar-footer {
+    flex-shrink: 0;
+    padding: 10px 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.14);
+}
+
+.btn-tema {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: var(--sgti-sidebar-text);
+    border-radius: 3px;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: background-color 0.15s ease;
+}
+
+.btn-tema:hover {
+    background: rgba(255, 255, 255, 0.11);
+    color: #FFFFFF;
+}
+
+.sidebar-logout-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 6px 10px;
+    margin-top: 6px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #E3A0A0;
+    text-decoration: none;
+    border: 1px solid rgba(227, 160, 160, 0.22);
+    background: rgba(176, 90, 89, 0.12);
+    transition: background-color 0.15s ease;
+}
+
+.sidebar-logout-link:hover {
+    background: rgba(176, 90, 89, 0.26);
+    color: #FFFFFF;
+}
+
+/* ==========================================================================
+   Topbar Corporativa Clássica & Área Principal
+   ========================================================================== */
+.sgti-shell {
+    margin-left: 244px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.2s ease;
+}
+
+.sgti-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    min-height: 48px;
+    background: var(--sgti-topbar-bg);
+    border-bottom: 1px solid var(--sgti-border);
+    padding: 6px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.sgti-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.sgti-sidebar-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--sgti-border-strong);
+    background: var(--sgti-surface);
+    color: var(--sgti-text);
+    border-radius: 3px;
+    width: 32px;
+    height: 30px;
+    padding: 0;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.sgti-sidebar-toggle-btn:hover {
+    background: var(--sgti-primary-soft);
+    border-color: var(--sgti-primary);
+    color: var(--sgti-primary);
+}
+
+/* Estado Recolhido no Desktop (>= 992px) */
+@media (min-width: 992px) {
+    html.sgti-sidebar-collapsed .sidebar {
+        width: 64px;
+    }
+
+    html.sgti-sidebar-collapsed .sgti-shell,
+    html.sgti-sidebar-collapsed body > .main-content {
+        margin-left: 64px;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-brand {
+        padding: 10px 8px;
+        align-items: center;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-logo-plate {
+        padding: 4px;
+        height: 38px;
+        width: 38px;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-logo-plate img.sidebar-logo-full {
+        display: none;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-logo-plate img.sidebar-logo-mini {
+        display: block;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-brand-caption {
+        display: none;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-section-label {
+        font-size: 0;
+        padding: 0;
+        margin: 8px 12px 6px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    html.sgti-sidebar-collapsed .sidebar .nav-link {
+        justify-content: center;
+        padding: 9px 0;
+        gap: 0;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar .nav-link span {
+        display: none;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar .nav-link i {
+        font-size: 1.08rem;
+        width: auto;
+    }
+
+    html.sgti-sidebar-collapsed .sidebar-footer {
+        padding: 8px 6px;
+    }
+
+    html.sgti-sidebar-collapsed .btn-tema span,
+    html.sgti-sidebar-collapsed .sidebar-logout-link span {
+        display: none;
+    }
+
+    html.sgti-sidebar-collapsed .btn-tema,
+    html.sgti-sidebar-collapsed .sidebar-logout-link {
+        padding: 7px 0;
+        gap: 0;
+    }
+}
+
+.sgti-breadcrumb {
+    font-size: 0.78rem;
+    color: var(--sgti-text-muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.sgti-breadcrumb strong {
+    color: var(--sgti-text);
+    font-weight: 600;
+}
+
+.sgti-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.78rem;
+    color: var(--sgti-text-muted);
+    flex-shrink: 0;
+}
+
+.sgti-user-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 9px;
+    background: var(--sgti-surface);
+    border: 1px solid var(--sgti-border);
+    border-radius: 3px;
+    color: var(--sgti-text);
+    font-weight: 500;
+}
+
+.sgti-role-tag {
+    font-size: 0.69rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 1px 6px;
+    border-radius: 2px;
+    background: var(--sgti-primary-soft);
+    color: var(--sgti-primary);
+    font-weight: 700;
+}
+
+.main-content {
+    margin-left: 0;
+    padding: 18px 22px 28px;
+    flex: 1 1 auto;
+}
+
+/* Compatibilidade se alguma página renderizar main-content direto sem sgti-shell */
+body > .main-content {
+    margin-left: 244px;
+}
+
+.sgti-page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--sgti-border);
+}
+
+.sgti-page-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--sgti-text);
+}
+
+.sgti-page-subtitle {
+    font-size: 0.8rem;
+    color: var(--sgti-text-muted);
+    margin: 2px 0 0;
+}
+
+/* ==========================================================================
+   Painéis, Cards & KPIs Clássicos
+   ========================================================================== */
+.card {
+    background-color: var(--sgti-surface);
+    border: 1px solid var(--sgti-border);
+    border-radius: 4px !important;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+}
+
+.card-header,
+.sgti-panel-header {
+    background: var(--sgti-header-bg);
+    border-bottom: 1px solid var(--sgti-border);
+    padding: 9px 14px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--sgti-table-head-text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.sgti-kpi-card {
+    background-color: var(--sgti-surface);
+    border: 1px solid var(--sgti-border);
+    border-top: 3px solid var(--sgti-primary);
+    border-radius: 4px;
+    padding: 14px 16px;
+    height: 100%;
+}
+
+.sgti-kpi-card.kpi-success { border-top-color: var(--sgti-success); }
+.sgti-kpi-card.kpi-warning { border-top-color: var(--sgti-warning); }
+.sgti-kpi-card.kpi-danger  { border-top-color: var(--sgti-danger); }
+.sgti-kpi-card.kpi-teal    { border-top-color: var(--sgti-teal); }
+.sgti-kpi-card.kpi-indigo  { border-top-color: var(--sgti-indigo); }
+.sgti-kpi-card.kpi-neutral { border-top-color: var(--sgti-neutral); }
+
+.sgti-kpi-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--sgti-text-muted);
+    margin-bottom: 4px;
+    display: block;
+}
+
+.sgti-kpi-value {
+    font-size: clamp(1.15rem, 2.1vw, 1.5rem);
+    font-weight: 700;
+    color: var(--sgti-text);
+    line-height: 1.2;
+    margin: 0;
+    word-break: break-word;
+}
+
+.sgti-kpi-meta {
+    font-size: 0.75rem;
+    color: var(--sgti-text-muted);
+    margin-top: 4px;
+}
+
+/* Suavização dos antigos blocos chamativos */
+.bg-gradient-capex {
+    background: linear-gradient(180deg, #3B668C 0%, #2F5475 100%) !important;
+    color: #F4F7FA !important;
+    border: 1px solid #284764 !important;
+    border-radius: 4px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ==========================================================================
+   Botões, Inputs, Badges & Modais Clássicos
+   ========================================================================== */
+.btn {
+    border-radius: 3px !important;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.38rem 0.8rem;
+    box-shadow: none !important;
+}
+
+.btn-sm {
+    font-size: 0.76rem;
+    padding: 0.26rem 0.58rem;
+}
+
+.btn-primary,
+.btn-info {
+    background-color: var(--sgti-primary) !important;
+    border-color: var(--sgti-primary-hover) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover,
+.btn-info:hover {
+    background-color: var(--sgti-primary-hover) !important;
+    border-color: #24435E !important;
+}
+
+.btn-success {
+    background-color: var(--sgti-success) !important;
+    border-color: #3F7059 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-warning {
+    background-color: var(--sgti-warning) !important;
+    border-color: #9A7338 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-danger {
+    background-color: var(--sgti-danger) !important;
+    border-color: #964948 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-outline-primary {
+    color: var(--sgti-primary);
+    border-color: var(--sgti-primary);
+}
+.btn-outline-primary:hover {
+    background-color: var(--sgti-primary);
+    color: #FFFFFF;
+}
+
+.form-control,
+.form-select {
+    border-radius: 3px !important;
+    border: 1px solid var(--sgti-border-strong) !important;
+    background-color: var(--sgti-surface) !important;
+    color: var(--sgti-text) !important;
+    font-size: 0.84rem;
+    padding: 0.36rem 0.62rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sgti-primary) !important;
+    box-shadow: 0 0 0 2px rgba(59, 102, 140, 0.18) !important;
+}
+
+.form-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--sgti-text-muted);
+    margin-bottom: 0.28rem;
+}
+
+.badge {
+    border-radius: 3px !important;
+    font-weight: 600;
+    font-size: 0.72rem;
+    padding: 0.3em 0.55em;
+    letter-spacing: 0.02em;
+}
+
+.badge-soft-primary { background: var(--sgti-primary-soft); color: var(--sgti-primary); border: 1px solid rgba(59, 102, 140, 0.22); }
+.badge-soft-success { background: var(--sgti-success-soft); color: var(--sgti-success); border: 1px solid rgba(75, 130, 104, 0.22); }
+.badge-soft-warning { background: var(--sgti-warning-soft); color: var(--sgti-warning); border: 1px solid rgba(181, 137, 70, 0.25); }
+.badge-soft-danger  { background: var(--sgti-danger-soft);  color: var(--sgti-danger);  border: 1px solid rgba(176, 90, 89, 0.22); }
+.badge-soft-neutral { background: var(--sgti-surface-alt);  color: var(--sgti-text-muted); border: 1px solid var(--sgti-border); }
+
+.modal-content {
+    border-radius: 4px !important;
+    border: 1px solid var(--sgti-border-strong) !important;
+    background-color: var(--sgti-surface) !important;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.18) !important;
+}
+
+.modal-header {
+    background: var(--sgti-header-bg);
+    border-bottom: 1px solid var(--sgti-border);
+    padding: 11px 16px;
+}
+
+.modal-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.modal-footer {
+    background: var(--sgti-surface-alt);
+    border-top: 1px solid var(--sgti-border);
+    padding: 9px 16px;
+}
+
+.alert {
+    border-radius: 3px !important;
+    font-size: 0.84rem;
+    padding: 0.65rem 0.9rem;
+}
+
+/* ==========================================================================
+   Tabelas & DataTables Corporativas
+   ========================================================================== */
+.table {
+    font-size: 0.83rem;
+    border-color: var(--sgti-border);
+    margin-bottom: 0;
+}
+
+.table > thead > tr > th {
+    background-color: var(--sgti-table-head-bg) !important;
+    color: var(--sgti-table-head-text) !important;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid var(--sgti-border-strong) !important;
+    border-top: 1px solid var(--sgti-border) !important;
+    padding: 8px 10px;
+    white-space: nowrap;
+}
+
+.table > tbody > tr > td {
+    padding: 7px 10px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--sgti-border);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    --bs-table-bg-type: var(--sgti-table-stripe);
+}
+
+.table-hover > tbody > tr:hover > * {
+    --bs-table-bg-state: var(--sgti-table-hover);
+}
+
+/* DataTables 2.x Bootstrap 5 styling refinement */
+.dt-container .dt-length,
+.dt-container .dt-search,
+.dt-container .dt-info,
+.dt-container .dt-paging {
+    font-size: 0.8rem;
+    color: var(--sgti-text-muted);
+}
+
+.dt-container .dt-search input,
+.dt-container .dt-length select {
+    border-radius: 3px !important;
+    border: 1px solid var(--sgti-border-strong) !important;
+    background: var(--sgti-surface) !important;
+    color: var(--sgti-text) !important;
+    padding: 3px 8px !important;
+    font-size: 0.8rem !important;
+}
+
+.dt-container .pagination .page-link {
+    border-radius: 2px !important;
+    font-size: 0.78rem;
+    padding: 4px 9px;
+    color: var(--sgti-text);
+    background: var(--sgti-surface);
+    border-color: var(--sgti-border);
+}
+
+.dt-container .pagination .page-item.active .page-link {
+    background-color: var(--sgti-primary);
+    border-color: var(--sgti-primary-hover);
+    color: #FFFFFF;
+}
+
+/* Abas clássicas */
+.nav-tabs {
+    border-bottom: 1px solid var(--sgti-border-strong);
+}
+.nav-tabs .nav-link {
+    border-radius: 3px 3px 0 0 !important;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--sgti-text-muted);
+    padding: 7px 14px;
+}
+.nav-tabs .nav-link.active {
+    background-color: var(--sgti-surface);
+    border-color: var(--sgti-border-strong) var(--sgti-border-strong) var(--sgti-surface);
+    color: var(--sgti-primary);
+}
+
+/* Gráficos */
+.chart-container {
+    position: relative;
+    height: 230px;
+    width: 100%;
+}
+
+/* SweetAlert2 Corporativo */
+.sgti-swal-popup {
+    border-radius: 4px !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif !important;
+    font-size: 0.9rem !important;
+}
+
+/* ==========================================================================
+   Tela de Login Clássica Corporativa — Organizada e Compacta (Tech Level)
+   ========================================================================== */
+.sgti-login-page {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #E2E7EC 0%, #D3DCE5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+[data-bs-theme="dark"] .sgti-login-page {
+    background: linear-gradient(180deg, #131D27 0%, #0D151D 100%);
+}
+
+.sgti-login-box {
+    width: 100%;
+    max-width: 720px;
+    background: var(--sgti-surface);
+    border: 1px solid var(--sgti-border-strong);
+    border-top: 4px solid #0F2F4B;
+    border-radius: 4px;
+    box-shadow: 0 6px 24px rgba(15, 47, 75, 0.14);
+    overflow: hidden;
+}
+
+.sgti-login-banner {
+    background: #ECEBEB;
+    color: #0F2F4B;
+    padding: 24px 22px;
+    border-right: 1px solid var(--sgti-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sgti-login-logo-full {
+    display: block;
+    width: auto;
+    max-width: 195px;
+    max-height: 145px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.sgti-login-logo-mobile {
+    display: block;
+    width: auto;
+    max-width: 138px;
+    max-height: 44px;
+    height: auto;
+    object-fit: contain;
+}
+
+.sgti-login-meta-strip {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #D1D6DB;
+    color: #3D5469;
+    font-size: 0.72rem;
+}
+
+.sgti-login-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.74rem;
+    color: #385066;
+}
+
+.sgti-login-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sgti-topbar-brand-icon {
+    width: 18px;
+    height: 18px;
+    border-radius: 2px;
+    border: 1px solid var(--sgti-border);
+    object-fit: contain;
+    background: var(--sgti-brand-paper);
+    flex-shrink: 0;
+}
+
+.sgti-tenant-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: var(--sgti-primary-soft);
+    color: var(--sgti-primary);
+    border: 1px solid rgba(65, 119, 155, 0.25);
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ==========================================================================
+   Responsividade Fluida (Desktop, Tablet e Mobile)
+   ========================================================================== */
+.sgti-sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1035;
+}
+
+.sgti-sidebar-backdrop.is-visible {
+    display: block;
+}
+
+.table-responsive {
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+        width: 248px;
+    }
+
+    .sidebar.is-open {
+        transform: translateX(0);
+    }
+
+    .sgti-shell,
+    body > .main-content {
+        margin-left: 0 !important;
+    }
+
+    .sidebar-mobile-close {
+        display: inline-flex;
+    }
+
+    .sgti-topbar {
+        padding: 6px 12px;
+    }
+
+    .main-content {
+        padding: 14px 12px 24px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .sgti-login-banner {
+        border-right: none;
+        border-bottom: 1px solid var(--sgti-border);
+        padding: 14px 18px;
+    }
+
+    .sgti-page-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .sgti-page-header > .btn,
+    .sgti-page-header > a.btn {
+        width: 100%;
+    }
+
+    .sgti-topbar-right {
+        gap: 6px;
+    }
+
+    .sgti-user-pill {
+        padding: 3px 7px;
+        font-size: 0.74rem;
+        max-width: 155px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .dt-container .row > div {
+        text-align: left !important;
+        margin-bottom: 6px;
+    }
+
+    .dt-container .dt-search input {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-top: 4px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .sgti-page-title {
+        font-size: 1.05rem;
+    }
+
+    .card-header {
+        flex-wrap: wrap;
+        font-size: 0.76rem;
+        padding: 8px 10px;
+    }
+
+    .card-body {
+        padding: 12px;
+    }
+
+    .table > thead > tr > th,
+    .table > tbody > tr > td {
+        padding: 6px 7px;
+        font-size: 0.78rem;
+    }
+}
+
+@media print {
+    .sidebar,
+    .sgti-topbar,
+    .sgti-sidebar-backdrop,
+    .no-print {
+        display: none !important;
+    }
+
+    .sgti-shell,
+    body > .main-content {
+        margin-left: 0 !important;
+    }
+
+    body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    .card {
+        border: 1px solid #CCCCCC !important;
+        box-shadow: none !important;
+    }
+}

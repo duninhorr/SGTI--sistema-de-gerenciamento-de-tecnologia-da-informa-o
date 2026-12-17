@@ -1,0 +1,21 @@
+{
+  "name": "sgti-techlevel-enterprise",
+  "version": "2.0.0",
+  "description": "SGTI TechLevel - Sistema Empresarial de Gestão de TI (TypeScript + Otimização Front-end)",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "esbuild src/ts/main.ts --bundle --format=iife --target=es2020 --minify --sourcemap --outfile=assets/js/sgti-core.js",
+    "watch": "esbuild src/ts/main.ts --bundle --format=iife --target=es2020 --sourcemap --watch --outfile=assets/js/sgti-core.js"
+  },
+  "devDependencies": {
+    "@types/bootstrap": "^5.2.10",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.6",
+    "dompurify": "^3.1.7",
+    "sweetalert2": "^11.14.5"
+  }
+}
