@@ -61,7 +61,8 @@ manutenção/
 │   ├── 02-BANCO-DE-DADOS.md
 │   ├── 03-MODULOS-DO-SISTEMA.md
 │   ├── 04-SEGURANCA-E-BOAS-PRATICAS.md
-│   └── 05-INSTALACAO-E-DEPLOY-GIT.md
+│   ├── 05-INSTALACAO-E-DEPLOY-GIT.md
+│   └── 06-DIVULGACAO-LINKEDIN.md
 ├── includes/
 │   ├── bootstrap.php               # Sessão segura, CSRF, uploads validados, auth ao vivo e RBAC
 │   └── layout.php                  # Head, Sidebar fixa/retrátil, Topbar com tenant/avatar e Footer
@@ -92,6 +93,7 @@ Toda a engenharia do sistema está documentada em detalhes na pasta [`docs/`](do
 3. **[Guia dos Módulos do Sistema](docs/03-MODULOS-DO-SISTEMA.md)** — Fluxos operacionais de cada módulo, incluindo Chat v3, Configurações e Histórico CSV.
 4. **[Segurança e Boas Práticas](docs/04-SEGURANCA-E-BOAS-PRATICAS.md)** — CSRF, PDO Native Prepares, hardening de uploads, RBAC e prevenção contra IDOR/XSS.
 5. **[Instalação, Ambiente e Publicação no Git](docs/05-INSTALACAO-E-DEPLOY-GIT.md)** — Passo a passo para subir o ambiente (XAMPP/Produção) e versionar no GitHub/GitLab.
+6. **[Kit de Divulgação Profissional (LinkedIn)](docs/06-DIVULGACAO-LINKEDIN.md)** — Textos prontos e [banner executivo 16:9](assets/img/linkedin-banner-sgti.jpg) para divulgação do projeto.
 
 ---
 
