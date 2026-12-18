@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/TypeScript-Core%20Runtime-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5">
   <img src="https://img.shields.io/badge/Arquitetura-Multi--Tenant-0F2F4B?style=flat-square" alt="Multi-Tenant">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-41779B?style=flat-square" alt="Apache 2.0 License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-Uso%20Gratuito%20(N%C3%A3o%20Comercial)-B45309?style=flat-square" alt="Licença Uso Gratuito Não Comercial"></a>
 </p>
 
 ---
@@ -114,6 +114,10 @@ Toda a engenharia do sistema está documentada em detalhes na pasta [`docs/`](do
 
 ---
 
-## Licença
+## Licença e Direitos Autorais
 
-Este projeto está licenciado sob a **Apache License 2.0**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+**Copyright © 2026 Luis Carlos Pereira dos Santos Junior — Tech Level. Todos os direitos reservados.**
+
+Este projeto é disponibilizado sob **Licença de Uso Gratuito Não Comercial** ([LICENSE](LICENSE)):
+- **Permitido**: baixar e utilizar gratuitamente para uso pessoal, educacional ou avaliação técnica sem fins lucrativos.
+- **Proibido** (sem autorização escrita do titular): **vender, revender, comercializar, oferecer como serviço pago (SaaS), copiar/redistribuir para terceiros** ou remover os créditos e a marca **Tech Level**.
